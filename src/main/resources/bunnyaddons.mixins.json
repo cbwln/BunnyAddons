@@ -2,7 +2,7 @@
 	"required": true,
 	"package": "com.cbwln.bunnyaddons.mixin",
 	"compatibilityLevel": "JAVA_25",
-	"client": [],
+	"client": ["LightmapMixin"],
 	"injectors": {
 		"defaultRequire": 1
 	},
