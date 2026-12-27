@@ -1,5 +1,6 @@
 package com.cbwln.bunnyaddons
 
+import com.cbwln.bunnyaddons.command.MainCommand
 import net.fabricmc.api.ClientModInitializer
 import org.slf4j.LoggerFactory
 
@@ -8,5 +9,7 @@ object BunnyAddons : ClientModInitializer {
 
 	private val LOGGER = LoggerFactory.getLogger(MOD_ID)
 
-	override fun onInitializeClient() {}
+	override fun onInitializeClient() {
+		MainCommand.register()
+	}
 }
